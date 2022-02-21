@@ -1,4 +1,4 @@
-![# Reunión grupal - Lunes 31 de enero de 2022](https://i.ibb.co/MP0HS8P/Portada.png)
+![# Reunión grupal - Lunes 31 de enero de 2022](https://i.ibb.co/7GctLBB/Reunion1.jpg)
 ## Lista de participantes
 - Adrián Fernández Alonso - UO264268
 - Alberto Fernández Azcoaga - UO179637
