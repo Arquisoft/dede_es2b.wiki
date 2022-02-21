@@ -1,6 +1,5 @@
-En esta página se indicará la arquitectura y herramientas que usaremos en nuestro proyecto, así como el listado de reuniones hechas.
-
 # Arquitectura
+<_Por completar_>
 
 # Reuniones
 *  [Reunión 1](https://github.com/Arquisoft/dede_es2b/wiki/Reuni%C3%B3n-1) -> Lunes 31 de enero del 2022
