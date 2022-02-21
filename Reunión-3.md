@@ -1,4 +1,4 @@
-![# Reunión grupal - Viernes 18 de febrero de 2022](https://i.ibb.co/rsWRB5J/Portada.jpg)
+![# Reunión grupal - Viernes 18 de febrero de 2022](https://i.ibb.co/PxnkkWt/Reunion3.jpg)
 ## Lista de participantes
 - Adrián Fernández Alonso - UO264268
 - Alberto Fernández Azcoaga - UO179637
