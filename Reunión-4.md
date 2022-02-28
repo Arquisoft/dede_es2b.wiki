@@ -16,5 +16,3 @@
 ## Tareas a realizar
 1. Asignar los diagramas a realizar por cada uno en el punto 6. [#25](https://github.com/Arquisoft/dede_es2b/issues/25)
 2. Aprendizaje de las tecnologías.
-
-Se ha acordado realizar otra reunión esta semana.
