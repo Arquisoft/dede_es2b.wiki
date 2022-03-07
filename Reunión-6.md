@@ -14,6 +14,7 @@
 4. Decisión de tener las imágenes de la tienda en un servidor online.
 5. Arreglados diagramas de añadir producto y login. [#25](https://github.com/Arquisoft/dede_es2b/issues/25)
 6. Establecer formato de dirección.
+7. Modificación de las labels.
 
 ## Tareas a realizar
 1. Arreglar punto 6. (Completar diagrama de confimación de compra)
