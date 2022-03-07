@@ -21,4 +21,5 @@
 3. Hacer carrito de compra.
 4. Control de sesiones.
 5. Ventana de carrito.
-6. Ventana de Admin.
+6. Ventana de registro.
+7. Ventana de Admin de añadir producto a la tienda.
