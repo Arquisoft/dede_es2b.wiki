@@ -8,7 +8,7 @@
 - Pedro Zahonero Mangas - UO276840
 
 ## Tareas realizadas
-1. Página de login.
+1. Página de login. [#66](https://github.com/Arquisoft/dede_es2b/issues/66)
 2. Listado de productos leyendo desde la base de datos.
 3. Api con peticiones de añadir productos, listado de productos...
 4. Decisión de tener las imágenes de la tienda en un servidor online.
