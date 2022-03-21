@@ -15,3 +15,5 @@ Dichas tecnologías son las siguientes:
 *  [Reunión 4](https://github.com/Arquisoft/dede_es2b/wiki/Reuni%C3%B3n-4) -> Lunes 21 de febrero del 2022
 *  [Reunión 5](https://github.com/Arquisoft/dede_es2b/wiki/Reuni%C3%B3n-5) -> Lunes 28 de febrero del 2022
 *  [Reunión 6](https://github.com/Arquisoft/dede_es2b/wiki/Reuni%C3%B3n-6) -> Lunes 7 de marzo del 2022
+*  [Reunión 7](https://github.com/Arquisoft/dede_es2b/wiki/Reuni%C3%B3n-7) -> Lunes 14 de marzo del 2022
+*  [Reunión 8](https://github.com/Arquisoft/dede_es2b/wiki/Reuni%C3%B3n-8) -> Lunes 21 de marzo del 2022
