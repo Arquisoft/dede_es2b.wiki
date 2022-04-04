@@ -24,4 +24,5 @@
 ([#151] https://github.com/Arquisoft/dede_es2b/issues/161)) 
 ([#150] https://github.com/Arquisoft/dede_es2b/issues/161))  
 7. Crear funcionalidad de editar pedidos. ([#163] https://github.com/Arquisoft/dede_es2b/issues/163))
-8. Realizar distintas mejoras visuales a la aplicación. 
+8. Realizar distintas mejoras visuales a la aplicación.
+([#164] https://github.com/Arquisoft/dede_es2b/issues/164)) 
