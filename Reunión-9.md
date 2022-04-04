@@ -1,4 +1,4 @@
-![# Reunión grupal - Lunes 28 de marzo de 2022](https://i.ibb.co/HtgCLrP/Portada9.png)
+![# Reunión grupal - Lunes 28 de marzo de 2022](https://raw.githubusercontent.com/Arquisoft/dede_es2b/Docs/docs/images/Imagenes%20Wiki/Portada9.png)
 ## Lista de participantes
 - Alberto Fernández Azcoaga - UO179637
 - Álex Caso Díaz - UO269855
