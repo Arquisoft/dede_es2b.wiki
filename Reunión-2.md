@@ -1,4 +1,4 @@
-![# Reunión grupal - Lunes 7 de febrero de 2022](https://i.ibb.co/MP0HS8P/Portada.png)
+![# Reunión grupal - Lunes 7 de febrero de 2022](https://raw.githubusercontent.com/Arquisoft/dede_es2b/Docs/docs/images/Imagenes%20Wiki/Portada2.png)
 ## Lista de participantes
 - Adrián Fernández Alonso - UO264268
 - Alberto Fernández Azcoaga - UO179637
