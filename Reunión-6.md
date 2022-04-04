@@ -1,4 +1,4 @@
-![# Reunión grupal - Lunes 7 de marzo de 2022](https://i.ibb.co/1LBd6Rb/Portada6.png)
+![# Reunión grupal - Lunes 7 de marzo de 2022](https://raw.githubusercontent.com/Arquisoft/dede_es2b/Docs/docs/images/Imagenes%20Wiki/Portada6.png)
 
 ## Lista de participantes
 - Adrián Fernández Alonso - UO264268
