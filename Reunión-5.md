@@ -1,4 +1,4 @@
-![# Reunión grupal - Lunes28 de febrero de 2022](https://i.ibb.co/SRXZxNR/Reunion5.jpg)
+![# Reunión grupal - Lunes28 de febrero de 2022](https://raw.githubusercontent.com/Arquisoft/dede_es2b/Docs/docs/images/Imagenes%20Wiki/Portada5.png)
 
 ## Lista de participantes
 - Adrián Fernández Alonso - UO264268
