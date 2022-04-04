@@ -1,4 +1,4 @@
-![# Reunión grupal - Lunes 21 de marzo de 2022](https://i.ibb.co/ydTFybQ/Portada8.png)
+![# Reunión grupal - Lunes 21 de marzo de 2022](https://raw.githubusercontent.com/Arquisoft/dede_es2b/Docs/docs/images/Imagenes%20Wiki/Portada8.png)
 ## Lista de participantes
 - Adrián Fernández Alonso - UO264268
 - Alberto Fernández Azcoaga - UO179637
